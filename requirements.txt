@@ -1,0 +1,5 @@
+ultralytics>=8.3,<9
+opencv-python>=4.8
+cvzone>=1.6
+twilio>=9,<10
+python-dotenv>=1,<2
